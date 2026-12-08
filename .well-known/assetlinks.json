@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tuckory.caregiverhandoff",
+      "sha256_cert_fingerprints": [
+        "2C:57:37:56:27:76:A3:3F:16:F2:86:99:B6:D5:24:E7:52:9F:42:60:13:4B:9D:D6:76:D7:B8:D6:00:99:E9:AA",
+        "FE:37:C7:F2:7C:8D:86:4C:5E:04:34:4B:AB:99:36:25:98:97:CF:10:CF:42:01:A5:68:C1:15:49:6F:09:7A:A5"
+      ]
+    }
+  }
+]
