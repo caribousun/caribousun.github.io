@@ -11,5 +11,31 @@
         "FE:37:C7:F2:7C:8D:86:4C:5E:04:34:4B:AB:99:36:25:98:97:CF:10:CF:42:01:A5:68:C1:15:49:6F:09:7A:A5"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tuckory.pregnancyweekbook",
+      "sha256_cert_fingerprints": [
+        "56:3C:9A:1C:8E:9C:FD:B9:C1:C4:5F:71:DB:59:F6:CD:E9:E6:1B:B0:50:5D:E8:39:C3:C3:44:D7:41:44:B3:F5",
+        "9E:29:23:47:73:AA:FA:BB:A1:7D:CB:99:AA:2A:5E:36:E1:3B:97:DF:C5:19:19:FE:DF:7B:38:97:6F:6E:17:97"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tuckory.homeschoolplanner",
+      "sha256_cert_fingerprints": [
+        "BF:0E:F1:A0:EB:A8:FA:79:67:72:0C:A1:6B:18:C9:C0:4F:24:16:83:B6:D0:3E:B1:E7:AA:CF:B9:4B:D8:7C:B0",
+        "24:53:B9:50:7B:7B:C3:1D:83:2A:8A:FD:05:6D:28:06:2F:D2:41:0F:54:25:77:1C:17:E2:FE:2F:66:E2:FA:87"
+      ]
+    }
   }
 ]
